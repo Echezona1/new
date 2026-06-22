@@ -1,0 +1,624 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <title>Ocean Crest School – Where Every Wave of Knowledge Counts</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- TOP BAR -->
+    <div class="topbar">
+      <div class="topbar-inner">
+        <div class="topbar-left">
+          <span>📞 +234 800 625 4321</span>
+          <span>✉️ info@oceancrестschool.edu.ng</span>
+        </div>
+        <div class="topbar-right">
+          <a href="#">Portal Login</a>
+          <a href="pages/admissions.html" class="topbar-cta">Apply Now</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- NAV -->
+    <nav id="navbar">
+      <div class="nav-inner">
+        <a href="index.html" class="nav-logo">
+          <div class="logo-icon">🌊</div>
+          <div class="logo-text">
+            <span class="logo-name">Ocean Crest School</span>
+            <span class="logo-sub">Where Every Wave of Knowledge Counts</span>
+          </div>
+        </a>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li class="has-dropdown">
+            <a href="#">About ▾</a>
+            <ul class="dropdown">
+              <li><a href="pages/about.html">Our Story</a></li>
+              <li>
+                <a href="pages/about.html#mission">Mission &amp; Vision</a>
+              </li>
+              <li><a href="pages/about.html#staff">Our Staff</a></li>
+            </ul>
+          </li>
+          <li class="has-dropdown">
+            <a href="#">Academics ▾</a>
+            <ul class="dropdown">
+              <li><a href="pages/academics.html">Overview</a></li>
+              <li><a href="pages/academics.html#primary">Primary School</a></li>
+              <li>
+                <a href="pages/academics.html#secondary">Secondary School</a>
+              </li>
+            </ul>
+          </li>
+          <li><a href="pages/admissions.html">Admissions</a></li>
+          <li><a href="pages/news.html">News &amp; Events</a></li>
+          <li><a href="pages/contact.html">Contact</a></li>
+        </ul>
+        <div
+          class="hamburger"
+          id="hamburger"
+          onclick="toggleNav()"
+          aria-label="Toggle navigation"
+        >
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-slides">
+        <div
+          class="hero-slide active"
+          style="
+            background-image: url(&quot;https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=1600&auto=format&fit=crop&quot;);
+          "
+        ></div>
+        <div
+          class="hero-slide"
+          style="
+            background-image: url(&quot;https://images.unsplash.com/photo-1509062522246-3755977927d7?w=1600&auto=format&fit=crop&quot;);
+          "
+        ></div>
+        <div
+          class="hero-slide"
+          style="
+            background-image: url(&quot;https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=1600&auto=format&fit=crop&quot;);
+          "
+        ></div>
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <span class="hero-tag">Welcome to Ocean Crest School</span>
+        <h1>Ride the Wave of<br /><span>Academic Excellence</span></h1>
+        <p>
+          A world-class learning community where young minds are inspired to
+          explore, discover, and achieve greatness — anchored in values,
+          propelled by passion.
+        </p>
+        <div class="hero-btns">
+          <a href="pages/admissions.html" class="btn-primary"
+            >Apply for Admission</a
+          >
+          <a href="pages/about.html" class="btn-ghost">Discover Our School</a>
+        </div>
+      </div>
+      <div class="hero-dots" id="heroDots"></div>
+    </section>
+
+    <!-- QUICK STATS -->
+    <section class="quick-stats">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <span class="stat-num" data-target="1800">0</span
+          ><span class="stat-plus">+</span>
+          <span class="stat-label">Students Enrolled</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="95">0</span
+          ><span class="stat-plus">+</span>
+          <span class="stat-label">Qualified Teachers</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="20">0</span
+          ><span class="stat-plus"> Yrs</span>
+          <span class="stat-label">Of Excellence</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="97">0</span
+          ><span class="stat-plus">%</span>
+          <span class="stat-label">WAEC Pass Rate</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- WELCOME -->
+    <section class="welcome section-pad">
+      <div class="container grid-2">
+        <div class="welcome-img">
+          <img
+            src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=700&auto=format&fit=crop"
+            alt="Students in class"
+          />
+          <div class="welcome-badge">
+            <span class="badge-num">20</span>
+            <span class="badge-text">Years of<br />Excellence</span>
+          </div>
+        </div>
+        <div class="welcome-text">
+          <span class="section-tag">Welcome to Our School</span>
+          <h2>Where Every Child is <span>Empowered to Soar</span></h2>
+          <p>
+            At Ocean Crest School, we believe learning should be as boundless as
+            the ocean. Our passionate educators, modern facilities, and
+            nurturing culture create a space where curiosity thrives, talent is
+            unlocked, and character is forged.
+          </p>
+          <p>
+            From early years through senior secondary, we offer a seamless
+            educational journey that prepares students for top universities,
+            careers, and life beyond the classroom.
+          </p>
+          <div class="welcome-features">
+            <div class="wf-item">
+              <span class="wf-icon">📚</span>
+              <div>
+                <strong>Holistic Curriculum</strong>
+                <p>
+                  Strong academics balanced with arts, sports, and life skills
+                </p>
+              </div>
+            </div>
+            <div class="wf-item">
+              <span class="wf-icon">🏆</span>
+              <div>
+                <strong>Award-Winning Results</strong>
+                <p>Consistently top scores in WAEC &amp; NECO examinations</p>
+              </div>
+            </div>
+            <div class="wf-item">
+              <span class="wf-icon">💻</span>
+              <div>
+                <strong>Digital Learning</strong>
+                <p>Smart classrooms and a fully-equipped ICT centre</p>
+              </div>
+            </div>
+            <div class="wf-item">
+              <span class="wf-icon">🌍</span>
+              <div>
+                <strong>Global Outlook</strong>
+                <p>Exchanges, competitions, and international partnerships</p>
+              </div>
+            </div>
+          </div>
+          <a href="pages/about.html" class="btn-primary">Learn More About Us</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCHOOL LEVELS -->
+    <section class="levels section-pad bg-light">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Our Programmes</span>
+          <h2>Education at Every Stage</h2>
+          <p>
+            From nursery through to sixth form, we provide a complete
+            educational pathway.
+          </p>
+        </div>
+        <div class="levels-grid">
+          <div class="level-card">
+            <div class="level-icon">🌱</div>
+            <h3>Nursery &amp; Creche</h3>
+            <p class="level-age">Ages 1 – 4</p>
+            <p>
+              A warm, safe space where the youngest learners develop social
+              skills, creativity, and early literacy through joyful, play-based
+              activities.
+            </p>
+            <a href="pages/academics.html" class="level-link">Explore →</a>
+          </div>
+          <div class="level-card featured">
+            <div class="level-badge">Most Popular</div>
+            <div class="level-icon">📖</div>
+            <h3>Primary School</h3>
+            <p class="level-age">Ages 5 – 11</p>
+            <p>
+              A rich, engaging curriculum that builds strong academic
+              foundations in literacy, numeracy, sciences, and the arts —
+              nurturing every child's natural curiosity.
+            </p>
+            <a href="pages/academics.html#primary" class="level-link"
+              >Explore →</a
+            >
+          </div>
+          <div class="level-card">
+            <div class="level-icon">🔬</div>
+            <h3>Junior Secondary</h3>
+            <p class="level-age">Ages 12 – 14</p>
+            <p>
+              Expanded subject choices, a stronger STEM focus, and the
+              development of critical thinking skills to set students up for
+              senior school challenges.
+            </p>
+            <a href="pages/academics.html#secondary" class="level-link"
+              >Explore →</a
+            >
+          </div>
+          <div class="level-card">
+            <div class="level-icon">🎓</div>
+            <h3>Senior Secondary</h3>
+            <p class="level-age">Ages 15 – 18</p>
+            <p>
+              Dedicated science, arts, and commercial tracks with full
+              preparation for WAEC, NECO, JAMB, and university entrance
+              examinations.
+            </p>
+            <a href="pages/academics.html#secondary" class="level-link"
+              >Explore →</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section class="why section-pad">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Why Choose Us</span>
+          <h2>The Ocean Crest Difference</h2>
+          <p>
+            We go beyond textbooks to develop confident, well-rounded young
+            people ready to lead and serve.
+          </p>
+        </div>
+        <div class="why-grid">
+          <div class="why-card">
+            <div class="why-icon">🏛️</div>
+            <h3>Modern Facilities</h3>
+            <p>
+              State-of-the-art classrooms, science labs, a well-stocked library,
+              computer centre, and a 350-seat multipurpose hall.
+            </p>
+          </div>
+          <div class="why-card">
+            <div class="why-icon">👩‍🏫</div>
+            <h3>Expert Teachers</h3>
+            <p>
+              All our teachers are degree-qualified, TRCN-certified, and
+              committed to ongoing professional development.
+            </p>
+          </div>
+          <div class="why-card">
+            <div class="why-icon">⚽</div>
+            <h3>Sports &amp; Arts</h3>
+            <p>
+              Football, basketball, swimming, debate, music, drama, and coding
+              clubs — we nurture every talent, not just academic ones.
+            </p>
+          </div>
+          <div class="why-card">
+            <div class="why-icon">🔒</div>
+            <h3>Safe Campus</h3>
+            <p>
+              24/7 security, CCTV coverage, an on-site clinic, and a rigorous
+              safeguarding policy for the protection of every student.
+            </p>
+          </div>
+          <div class="why-card">
+            <div class="why-icon">📱</div>
+            <h3>Parent Portal</h3>
+            <p>
+              Stay informed with real-time updates on your child's attendance,
+              grades, fees, and school announcements — all in one place.
+            </p>
+          </div>
+          <div class="why-card">
+            <div class="why-icon">🤝</div>
+            <h3>Strong Values</h3>
+            <p>
+              Character is built through service learning, leadership clubs,
+              cultural festivals, and a strong community ethos.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWS -->
+    <section class="news section-pad bg-light">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Latest Updates</span>
+          <h2>News &amp; Upcoming Events</h2>
+          <p>
+            Stay up to date with everything happening at Ocean Crest School.
+          </p>
+        </div>
+        <div class="news-grid">
+          <article class="news-card featured-news">
+            <div class="news-img">
+              <img
+                src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=700&auto=format&fit=crop"
+                alt="Award ceremony"
+              />
+              <span class="news-cat">Achievement</span>
+            </div>
+            <div class="news-body">
+              <span class="news-date">📅 June 5, 2026</span>
+              <h3>Ocean Crest Students Win Regional Robotics Championship</h3>
+              <p>
+                Our JSS3 team brought home the top prize at the 2026 South-South
+                Regional Robotics &amp; Innovation Championship held in Port
+                Harcourt.
+              </p>
+              <a href="pages/news.html" class="news-link">Read More →</a>
+            </div>
+          </article>
+          <article class="news-card">
+            <div class="news-img">
+              <img
+                src="https://images.unsplash.com/photo-1546410531-bb4caa6b424d?w=500&auto=format&fit=crop"
+                alt="Graduation"
+              /><span class="news-cat">Event</span>
+            </div>
+            <div class="news-body">
+              <span class="news-date">📅 June 28, 2026</span>
+              <h3>Annual Graduation Ceremony 2026</h3>
+              <p>
+                Celebrate with us as our SS3 class of 2026 marks the end of an
+                incredible journey at Ocean Crest School.
+              </p>
+              <a href="pages/news.html" class="news-link">Read More →</a>
+            </div>
+          </article>
+          <article class="news-card">
+            <div class="news-img">
+              <img
+                src="https://images.unsplash.com/photo-1485546246426-74dc88dec4d9?w=500&auto=format&fit=crop"
+                alt="Sports day"
+              /><span class="news-cat">Sports</span>
+            </div>
+            <div class="news-body">
+              <span class="news-date">📅 July 12, 2026</span>
+              <h3>Inter-House Sports Day 2026</h3>
+              <p>
+                Blue Tides, Red Sharks, Gold Marlins, and Green Dolphins face
+                off in our most exciting annual sports competition.
+              </p>
+              <a href="pages/news.html" class="news-link">Read More →</a>
+            </div>
+          </article>
+        </div>
+        <div class="section-cta">
+          <a href="pages/news.html" class="btn-outline"
+            >View All News &amp; Events</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials section-pad">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">What People Say</span>
+          <h2>Voices from Our Community</h2>
+        </div>
+        <div class="testimonials-slider" id="testiSlider">
+          <div class="testi-card active">
+            <div class="testi-stars">★★★★★</div>
+            <p>
+              "Ocean Crest School transformed my daughter completely. She's now
+              confident, curious, and performing exceptionally well. The
+              teachers here genuinely care about each child's growth."
+            </p>
+            <div class="testi-author">
+              <img
+                src="https://randomuser.me/api/portraits/women/44.jpg"
+                alt="Parent"
+              />
+              <div>
+                <strong>Mrs. Chidinma Okafor</strong
+                ><span>Parent of SS1 Student</span>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p>
+              "I graduated from Ocean Crest in 2023 and secured admission to
+              study Engineering at UNILAG. The maths and science teachers here
+              are absolutely world-class."
+            </p>
+            <div class="testi-author">
+              <img
+                src="https://randomuser.me/api/portraits/men/32.jpg"
+                alt="Alumni"
+              />
+              <div>
+                <strong>Emeka Nwosu</strong><span>Alumni — Class of 2023</span>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p>
+              "Teaching at Ocean Crest for the past 6 years has been immensely
+              rewarding. The school invests in its teachers and fosters an
+              environment where innovation in the classroom is celebrated."
+            </p>
+            <div class="testi-author">
+              <img
+                src="https://randomuser.me/api/portraits/women/68.jpg"
+                alt="Teacher"
+              />
+              <div>
+                <strong>Miss Adaeze Eze</strong
+                ><span>Head of English Department</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-controls">
+          <button onclick="prevTesti()" aria-label="Previous">&#8249;</button>
+          <div class="testi-dots" id="testiDots"></div>
+          <button onclick="nextTesti()" aria-label="Next">&#8250;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY STRIP -->
+    <section class="gallery-strip">
+      <div class="gallery-strip-grid">
+        <div class="gs-item">
+          <img
+            src="https://images.unsplash.com/photo-1588072432836-e10032774350?w=500&auto=format&fit=crop"
+            alt="Classroom"
+          />
+        </div>
+        <div class="gs-item">
+          <img
+            src="https://images.unsplash.com/photo-1567168544646-208fa5d408fb?w=500&auto=format&fit=crop"
+            alt="Library"
+          />
+        </div>
+        <div class="gs-item">
+          <img
+            src="https://images.unsplash.com/photo-1564981797816-1043664bf78d?w=500&auto=format&fit=crop"
+            alt="Science lab"
+          />
+        </div>
+        <div class="gs-item">
+          <img
+            src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=500&auto=format&fit=crop"
+            alt="Sports"
+          />
+        </div>
+        <div class="gs-item">
+          <img
+            src="https://images.unsplash.com/photo-1598257006458-087169a1f08d?w=500&auto=format&fit=crop"
+            alt="Students"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA BANNER -->
+    <section class="cta-banner">
+      <div
+        class="cta-bg"
+        style="
+          background-image: url(&quot;https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=1600&auto=format&fit=crop&quot;);
+        "
+      ></div>
+      <div class="cta-overlay"></div>
+      <div class="cta-content">
+        <h2>Ready to Join the Ocean Crest Family?</h2>
+        <p>
+          Admissions for the 2026/2027 academic session are now open. Give your
+          child the best start — secure their place today.
+        </p>
+        <div class="hero-btns">
+          <a href="pages/admissions.html" class="btn-primary"
+            >Start Application</a
+          >
+          <a href="pages/contact.html" class="btn-ghost">Book a School Tour</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-top">
+        <div class="container footer-grid">
+          <div class="footer-brand">
+            <div class="nav-logo footer-logo">
+              <div class="logo-icon">🌊</div>
+              <div class="logo-text">
+                <span class="logo-name" style="color: #fff"
+                  >Ocean Crest School</span
+                >
+                <span class="logo-sub"
+                  >Where Every Wave of Knowledge Counts</span
+                >
+              </div>
+            </div>
+            <p>
+              Empowering the next generation through academic excellence, strong
+              values, and a passion for lifelong learning since 2006.
+            </p>
+            <div class="social-links">
+              <a href="#" aria-label="Facebook">📘</a>
+              <a href="#" aria-label="Twitter">🐦</a>
+              <a href="#" aria-label="Instagram">📷</a>
+              <a href="#" aria-label="YouTube">▶️</a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="pages/about.html">About Us</a></li>
+              <li><a href="pages/academics.html">Academics</a></li>
+              <li><a href="pages/admissions.html">Admissions</a></li>
+              <li><a href="pages/news.html">News &amp; Events</a></li>
+              <li><a href="pages/contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Academics</h4>
+            <ul>
+              <li><a href="pages/academics.html">Nursery &amp; Creche</a></li>
+              <li><a href="pages/academics.html#primary">Primary School</a></li>
+              <li>
+                <a href="pages/academics.html#secondary">Junior Secondary</a>
+              </li>
+              <li>
+                <a href="pages/academics.html#secondary">Senior Secondary</a>
+              </li>
+              <li><a href="#">School Calendar</a></li>
+              <li><a href="#">E-Library</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Contact Us</h4>
+            <ul class="footer-contact">
+              <li>
+                📍 5 Seabreeze Avenue, GRA Phase 2,<br />Port Harcourt, Rivers
+                State
+              </li>
+              <li>📞 +234 800 625 4321</li>
+              <li>✉️ info@oceancrестschool.edu.ng</li>
+              <li>🕐 Mon – Fri: 7:30am – 4:00pm</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="container footer-bottom-inner">
+          <p>© 2026 Ocean Crest School. All rights reserved.</p>
+          <div>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Use</a>
+            <a href="#">Sitemap</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
